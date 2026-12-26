@@ -5,6 +5,8 @@
 
 Perusahaan ingin mengenali peserta pelatihan yang sedang mencari pekerjaan baru. Target `ingin_pindah_kerja` bernilai **1** untuk ingin pindah dan **0** untuk tidak ingin pindah. Model memperkirakan label tersebut. Label ini tidak menyatakan peserta pasti menerima tawaran kerja.
 
+[Buka aplikasi Streamlit](https://uas-bengkod-ds04-15240.streamlit.app/) · [Lihat notebook](https://github.com/AbubakarRhafly/UAS-Bengkod-DS04-15240/blob/main/UAS_Bengkod_DS04_15240_Final.ipynb)
+
 ## Hasil utama
 
 Dari 25.000 baris, 5.842 salinan profil dengan ID berbeda dikeluarkan sebelum split. Tidak ada ID yang sama. Pembagian stratified menghasilkan 15.326 profil latih dan 3.832 profil uji. RandomOverSampler bekerja pada bagian latih setiap fold. Sepuluh masukan menghasilkan dua indikator tambahan untuk rentang pengalaman dan kelengkapan data perusahaan.
@@ -29,11 +31,3 @@ Pilih model, isi formulir, lalu tekan **Lihat prediksi**. Untuk demo, pilih **Ba
 2. Unduh [dataset UAS](https://www.kaggle.com/datasets/muhaldo/prediksi-pindah-kerja) dan letakkan UAS_DS_BENGKOD.csv di folder kerja. CSV mentah tidak diperlukan untuk menjalankan aplikasi.
 3. Buka notebook melalui `python -m jupyterlab` dan jalankan 1.1 hingga 6.7 secara berurutan. Sel 3.1 menulis ulang modul fitur. Hasil ekspor aplikasi berada di subfolder repo. Untuk memperbarui aplikasi, gunakan seluruh hasil ekspor bersama-sama.
 4. Saat memakai Colab, unggah CSV ke Files. Jika versi pustaka berbeda, gunakan lingkungan Python 3.12 dengan dependensi yang disediakan untuk mereproduksi hasil.
-
-## Publikasi
-
-1. Masuk ke akun AbubakarRhafly. Buat [repositori GitHub](https://github.com/new) bernama UAS-Bengkod-DS04-15240, pilih Public dan buat repositori tanpa README otomatis karena paket sudah memuat README.md.
-2. Pilih **uploading an existing file** atau **Add file → Upload files**. Unggah sembilan berkas hasil ekstraksi langsung pada tingkat teratas, termasuk notebook dan model.joblib. Pastikan app.py berada sejajar dengan requirements.txt. Klik **Commit changes** di main.
-3. Masuk ke [Streamlit Community Cloud](https://share.streamlit.io/) dengan GitHub. Klik **Create app**, pilih deployment dari GitHub dan masukkan repositori yang baru dibuat, branch `main`, serta `app.py`. Di **Advanced settings** pilih Python 3.12, lalu klik **Deploy**.
-4. Buka kedua tautan dari jendela privat. Periksa notebook, coba prediksi tunggal dan perbandingan tiga model. Periksa log aplikasi bila ada kesalahan dependensi.
-5. Cantumkan nama, NIM, URL repositori dan URL aplikasi yang berhasil dijalankan dalam satu PDF pengumpulan.
